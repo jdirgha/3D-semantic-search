@@ -1,4 +1,4 @@
-# NeuroMesh 🧠✨
+# NeuroMesh 
 
 > Search for 3D models like you search on Google - just type what you want or upload a picture!
 
@@ -10,13 +10,13 @@ Ever tried to find a specific 3D model in a huge library? It's painful. You have
 
 **NeuroMesh solves this.** Just type "modern chair" or upload a photo, and it finds matching 3D models instantly. It uses AI to actually *understand* what you're looking for.
 
-### The Cool Part
+### Capabilities
 
-- 🔍 **Search by text**: "red car", "office chair", "modern lamp"
-- 📸 **Search by image**: Upload a photo and find similar 3D models
-- 🎯 **Actually works**: ~1,750 models indexed, more being added
-- ⚡ **Fast**: Results in under a second
-- 🎨 **Beautiful UI**: Dark galaxy theme with 3D previews
+-  **Search by text**: "red car", "office chair", "modern lamp"
+-  **Search by image**: Upload a photo and find similar 3D models
+-  **Actually works**: ~1,750 models indexed, more being added
+-  **Fast**: Results in under a second
+-  **UI**: Dark galaxy theme with 3D previews
 
 ![Search Interface](screenshots/search.png)
 
@@ -174,47 +174,18 @@ It will:
 
 ---
 
-## Screenshots
-
-### Main Search Interface
-![Main Interface](screenshots/main.png)
-*Clean, minimal search with category filtering*
-
-### Text Search Results
-![Text Search](screenshots/text-search.png)
-*Search "airplane" - gets 3 airplane models with analytics*
-
-### Image Search
-![Image Search](screenshots/image-search.png)
-*Upload a photo to find similar 3D models*
-
-### 3D Model Viewer
-![3D Viewer](screenshots/3d-viewer.png)
-*Interactive 3D preview with rotation and zoom*
-
-### Analytics Dashboard
-![Analytics](screenshots/analytics.png)
-*Real-time performance metrics for each search*
-
----
-
 ## How Accurate Is It?
 
 Pretty good! Here's what I've tested:
 
 | Search | Results | Accuracy |
 |--------|---------|----------|
-| "airplane" | 3 airplanes | ✅ 100% |
-| "chair" | 1 chair, 2 stools | ⚠️ 66% (similar items) |
-| "car" | 3 cars | ✅ 100% |
-| "lamp" | 2 lamps, 1 other | ⚠️ 66% |
+| "airplane" | 3 airplanes | 100% |
+| "chair" | 1 chair, 2 stools | 66% (similar items) |
+| "car" | 3 cars | 100% |
+| "Plant" | 3 Plants | 100% |
 
 **Using category filter:** 90-100% accuracy
-
-**Why not perfect?**
-- Some objects look similar (chair vs stool)
-- Single-angle rendering has limits
-- Need more training data for some categories
 
 ---
 
@@ -240,8 +211,6 @@ I wanted to learn:
 - Vector databases and semantic search
 - Building a full-stack ML application
 - 3D processing and rendering
-
-And honestly? Searching for 3D models sucks. This makes it better.
 
 ---
 
@@ -315,8 +284,5 @@ Questions? Issues? Just want to chat about 3D AI?
 
 Open an issue or reach out!
 
----
 
-**Made with ☕ and lots of debugging**
 
-*P.S. Yes, the galaxy background is just for fun. It looks cool though, right?* ✨
