@@ -18,7 +18,7 @@ Ever tried to find a specific 3D model in a huge library? It's painful. You have
 -  **Fast**: Results in under a second
 -  **UI**: Dark galaxy theme with 3D previews
 
-![Search Interface](screenshots/search.png)
+![Search Interface](screenshots/image.png)
 
 ---
 
@@ -32,7 +32,7 @@ Think of it like this:
 
 No manual tagging, no complicated categories - just smart AI matching.
 
-![3D Model Viewer](screenshots/3d-viewer.png)
+![3D Model Viewer](screenshots/3d.png)
 
 ---
 
