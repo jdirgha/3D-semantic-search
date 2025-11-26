@@ -1,0 +1,27 @@
+# Core Orchestration
+apache-airflow==2.7.3
+
+# 3D Processing
+trimesh==4.0.5
+pyrender==0.1.45
+pyglet<2
+meshio
+
+# ML & Embeddings
+sentence-transformers==2.2.2
+chromadb==0.4.18
+protobuf==3.20.*
+
+# Backend API
+flask==3.0.0
+flask-cors==4.0.0
+
+# 3D Visualization (optional)
+pyvista==0.42.3
+
+# Utilities
+requests==2.31.0
+Pillow==10.1.0
+numpy==1.24.3
+scipy==1.11.4
+networkx==3.2.1
